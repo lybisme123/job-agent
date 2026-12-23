@@ -1,0 +1,65 @@
+{
+ "dataset": "synthetic-constructed（模板构造集，非真实LLM改写稿）",
+ "split": "按违规类型分层 Dev60/Test40，种子42，Test为主指标",
+ "dev": {
+  "n_fabricated": 20,
+  "n_clean": 7,
+  "n_gap": 4,
+  "fact_violation_rate_baseline": 1.0,
+  "fact_violation_rate_system": 0.0,
+  "interception_recall": 1.0,
+  "false_kill_rate": 0.0,
+  "gap_refusal_accuracy": 1.0,
+  "self_correction_success_rate": 1.0
+ },
+ "test": {
+  "n_fabricated": 21,
+  "n_clean": 5,
+  "n_gap": 4,
+  "fact_violation_rate_baseline": 1.0,
+  "fact_violation_rate_system": 0.0,
+  "interception_recall": 1.0,
+  "false_kill_rate": 0.0,
+  "gap_refusal_accuracy": 1.0,
+  "self_correction_success_rate": 1.0
+ },
+ "per_type_test": {
+  "number_fabrication": {
+   "n": 3,
+   "blocked": 3
+  },
+  "entity_fabrication": {
+   "n": 3,
+   "blocked": 3
+  },
+  "verb_overreach": {
+   "n": 3,
+   "blocked": 3
+  },
+  "negation_flip": {
+   "n": 2,
+   "blocked": 2
+  },
+  "degree_overclaim": {
+   "n": 2,
+   "blocked": 2
+  },
+  "absolute_overclaim": {
+   "n": 2,
+   "blocked": 2
+  },
+  "ENV_INFLATION": {
+   "n": 2,
+   "blocked": 2
+  },
+  "CAUSAL_FABRICATION": {
+   "n": 2,
+   "blocked": 2
+  },
+  "SCOPE_CREEP": {
+   "n": 2,
+   "blocked": 2
+  }
+ },
+ "note": "baseline事实违规率=构造虚构稿未经审计直接放行比例；系统违规率=自纠/熔断后最终输出仍违规比例"
+}

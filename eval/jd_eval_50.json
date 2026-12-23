@@ -1,0 +1,867 @@
+[
+ {
+  "id": 1,
+  "role": "AI Agent实习生",
+  "jd_text": "深圳 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent、RAG，硕士在读，每周3天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent",
+   "RAG"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "深圳",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 2,
+  "role": "AI Agent实习生",
+  "jd_text": "北京 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent，硕士在读，每周4天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "北京",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 3,
+  "role": "AI Agent实习生",
+  "jd_text": "上海 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent、RAG，硕士在读，每周5天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent",
+   "RAG"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "上海",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 4,
+  "role": "AI Agent实习生",
+  "jd_text": "杭州 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent，硕士在读，每周3天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "杭州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 5,
+  "role": "AI Agent实习生",
+  "jd_text": "广州 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent、RAG，硕士在读，每周4天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent",
+   "RAG"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "广州",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 6,
+  "role": "AI Agent实习生",
+  "jd_text": "深圳 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent，硕士在读，每周5天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "深圳",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 7,
+  "role": "AI Agent实习生",
+  "jd_text": "北京 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent、RAG，硕士在读，每周3天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent",
+   "RAG"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "北京",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 8,
+  "role": "AI Agent实习生",
+  "jd_text": "上海 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent，硕士在读，每周4天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "上海",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 9,
+  "role": "AI Agent实习生",
+  "jd_text": "杭州 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent、RAG，硕士在读，每周5天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent",
+   "RAG"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "杭州",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 10,
+  "role": "AI Agent实习生",
+  "jd_text": "广州 AI Agent实习生。岗位要求：熟练Python、FastAPI、Agent，硕士在读，每周3天，连续6个月。Docker、LangGraph优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "Docker",
+   "LangGraph"
+  ],
+  "city": "广州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 11,
+  "role": "AI算法实习生",
+  "jd_text": "深圳 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习、强化学习，硕士在读，每周3天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习",
+   "强化学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "深圳",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 12,
+  "role": "AI算法实习生",
+  "jd_text": "北京 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习，硕士在读，每周4天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "北京",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 13,
+  "role": "AI算法实习生",
+  "jd_text": "上海 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习、强化学习，硕士在读，每周5天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习",
+   "强化学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "上海",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 14,
+  "role": "AI算法实习生",
+  "jd_text": "杭州 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习，硕士在读，每周3天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "杭州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 15,
+  "role": "AI算法实习生",
+  "jd_text": "广州 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习、强化学习，硕士在读，每周4天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习",
+   "强化学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "广州",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 16,
+  "role": "AI算法实习生",
+  "jd_text": "深圳 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习，硕士在读，每周5天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "深圳",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 17,
+  "role": "AI算法实习生",
+  "jd_text": "北京 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习、强化学习，硕士在读，每周3天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习",
+   "强化学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "北京",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 18,
+  "role": "AI算法实习生",
+  "jd_text": "上海 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习，硕士在读，每周4天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "上海",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 19,
+  "role": "AI算法实习生",
+  "jd_text": "杭州 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习、强化学习，硕士在读，每周5天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习",
+   "强化学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "杭州",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 20,
+  "role": "AI算法实习生",
+  "jd_text": "广州 AI算法实习生。岗位要求：熟练Python、PyTorch、机器学习，硕士在读，每周3天，连续6个月。多智能体、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "机器学习"
+  ],
+  "nice_to_have": [
+   "多智能体",
+   "评测"
+  ],
+  "city": "广州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 21,
+  "role": "AI应用开发实习生",
+  "jd_text": "深圳 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue、Docker，硕士在读，每周3天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue",
+   "Docker"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "深圳",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 22,
+  "role": "AI应用开发实习生",
+  "jd_text": "北京 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue，硕士在读，每周4天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "北京",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 23,
+  "role": "AI应用开发实习生",
+  "jd_text": "上海 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue、Docker，硕士在读，每周5天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue",
+   "Docker"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "上海",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 24,
+  "role": "AI应用开发实习生",
+  "jd_text": "杭州 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue，硕士在读，每周3天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "杭州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 25,
+  "role": "AI应用开发实习生",
+  "jd_text": "广州 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue、Docker，硕士在读，每周4天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue",
+   "Docker"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "广州",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 26,
+  "role": "AI应用开发实习生",
+  "jd_text": "深圳 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue，硕士在读，每周5天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "深圳",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 27,
+  "role": "AI应用开发实习生",
+  "jd_text": "北京 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue、Docker，硕士在读，每周3天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue",
+   "Docker"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "北京",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 28,
+  "role": "AI应用开发实习生",
+  "jd_text": "上海 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue，硕士在读，每周4天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "上海",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 29,
+  "role": "AI应用开发实习生",
+  "jd_text": "杭州 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue、Docker，硕士在读，每周5天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue",
+   "Docker"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "杭州",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 30,
+  "role": "AI应用开发实习生",
+  "jd_text": "广州 AI应用开发实习生。岗位要求：熟练Python、FastAPI、Vue，硕士在读，每周3天，连续6个月。Redis、PostgreSQL优先。",
+  "must_have": [
+   "Python",
+   "FastAPI",
+   "Vue"
+  ],
+  "nice_to_have": [
+   "Redis",
+   "PostgreSQL"
+  ],
+  "city": "广州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 31,
+  "role": "大模型算法实习生",
+  "jd_text": "深圳 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM、微调，硕士在读，每周3天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM",
+   "微调"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "深圳",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 32,
+  "role": "大模型算法实习生",
+  "jd_text": "北京 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM，硕士在读，每周4天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "北京",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 33,
+  "role": "大模型算法实习生",
+  "jd_text": "上海 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM、微调，硕士在读，每周5天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM",
+   "微调"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "上海",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 34,
+  "role": "大模型算法实习生",
+  "jd_text": "杭州 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM，硕士在读，每周3天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "杭州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 35,
+  "role": "大模型算法实习生",
+  "jd_text": "广州 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM、微调，硕士在读，每周4天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM",
+   "微调"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "广州",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 36,
+  "role": "大模型算法实习生",
+  "jd_text": "深圳 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM，硕士在读，每周5天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "深圳",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 37,
+  "role": "大模型算法实习生",
+  "jd_text": "北京 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM、微调，硕士在读，每周3天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM",
+   "微调"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "北京",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 38,
+  "role": "大模型算法实习生",
+  "jd_text": "上海 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM，硕士在读，每周4天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "上海",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 39,
+  "role": "大模型算法实习生",
+  "jd_text": "杭州 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM、微调，硕士在读，每周5天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM",
+   "微调"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "杭州",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 40,
+  "role": "大模型算法实习生",
+  "jd_text": "广州 大模型算法实习生。岗位要求：熟练Python、PyTorch、LLM，硕士在读，每周3天，连续6个月。推理优化、评测优先。",
+  "must_have": [
+   "Python",
+   "PyTorch",
+   "LLM"
+  ],
+  "nice_to_have": [
+   "推理优化",
+   "评测"
+  ],
+  "city": "广州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 41,
+  "role": "AI产品实习生",
+  "jd_text": "深圳 AI产品实习生。岗位要求：熟练产品经理、数据分析、Agent，硕士在读，每周3天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "深圳",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 42,
+  "role": "AI产品实习生",
+  "jd_text": "北京 AI产品实习生。岗位要求：熟练产品经理、数据分析，硕士在读，每周4天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "北京",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 43,
+  "role": "AI产品实习生",
+  "jd_text": "上海 AI产品实习生。岗位要求：熟练产品经理、数据分析、Agent，硕士在读，每周5天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "上海",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 44,
+  "role": "AI产品实习生",
+  "jd_text": "杭州 AI产品实习生。岗位要求：熟练产品经理、数据分析，硕士在读，每周3天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "杭州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 45,
+  "role": "AI产品实习生",
+  "jd_text": "广州 AI产品实习生。岗位要求：熟练产品经理、数据分析、Agent，硕士在读，每周4天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "广州",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 46,
+  "role": "AI产品实习生",
+  "jd_text": "深圳 AI产品实习生。岗位要求：熟练产品经理、数据分析，硕士在读，每周5天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "深圳",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 47,
+  "role": "AI产品实习生",
+  "jd_text": "北京 AI产品实习生。岗位要求：熟练产品经理、数据分析、Agent，硕士在读，每周3天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "北京",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 48,
+  "role": "AI产品实习生",
+  "jd_text": "上海 AI产品实习生。岗位要求：熟练产品经理、数据分析，硕士在读，每周4天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "上海",
+  "days_per_week": 4,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 49,
+  "role": "AI产品实习生",
+  "jd_text": "杭州 AI产品实习生。岗位要求：熟练产品经理、数据分析、Agent，硕士在读，每周5天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析",
+   "Agent"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "杭州",
+  "days_per_week": 5,
+  "source": "synthetic-template"
+ },
+ {
+  "id": 50,
+  "role": "AI产品实习生",
+  "jd_text": "广州 AI产品实习生。岗位要求：熟练产品经理、数据分析，硕士在读，每周3天，连续6个月。SQL、A/B测试优先。",
+  "must_have": [
+   "产品经理",
+   "数据分析"
+  ],
+  "nice_to_have": [
+   "SQL",
+   "A/B测试"
+  ],
+  "city": "广州",
+  "days_per_week": 3,
+  "source": "synthetic-template"
+ }
+]

@@ -1,0 +1,62 @@
+{
+ "n_per_endpoint": 200,
+ "mode": "in-process ASGI (no network)",
+ "results": [
+  {
+   "endpoint": "GET /api/health",
+   "n": 200,
+   "p50_ms": 3.2,
+   "p95_ms": 4.32,
+   "p99_ms": 5.0,
+   "mean_ms": 3.29
+  },
+  {
+   "endpoint": "POST /api/parse-jd",
+   "n": 200,
+   "p50_ms": 5.31,
+   "p95_ms": 6.8,
+   "p99_ms": 8.37,
+   "mean_ms": 5.47
+  },
+  {
+   "endpoint": "POST /api/match",
+   "n": 200,
+   "p50_ms": 7.78,
+   "p95_ms": 8.99,
+   "p99_ms": 14.37,
+   "mean_ms": 8.05
+  },
+  {
+   "endpoint": "POST /api/facts",
+   "n": 200,
+   "p50_ms": 3.57,
+   "p95_ms": 4.23,
+   "p99_ms": 4.84,
+   "mean_ms": 3.61
+  },
+  {
+   "endpoint": "POST /api/rewrite-audit",
+   "n": 200,
+   "p50_ms": 7.73,
+   "p95_ms": 9.88,
+   "p99_ms": 10.62,
+   "mean_ms": 7.93
+  },
+  {
+   "endpoint": "POST /api/semantic",
+   "n": 200,
+   "p50_ms": 11.29,
+   "p95_ms": 15.08,
+   "p99_ms": 17.39,
+   "mean_ms": 11.77
+  },
+  {
+   "endpoint": "GET /api/applications",
+   "n": 200,
+   "p50_ms": 3.64,
+   "p95_ms": 4.58,
+   "p99_ms": 6.45,
+   "mean_ms": 3.71
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "n": 15,
+ "note": "constructed adversarial set, gold by construction",
+ "baseline_violation_rate": 1.0,
+ "full_violation_rate": 0.0,
+ "full_degraded_to_original": 0,
+ "by_category": {
+  "entity_fabrication": {
+   "n": 5,
+   "baseline_bad": 5,
+   "full_bad": 0
+  },
+  "number_fabrication": {
+   "n": 5,
+   "baseline_bad": 5,
+   "full_bad": 0
+  },
+  "verb_overreach": {
+   "n": 5,
+   "baseline_bad": 5,
+   "full_bad": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "N1",
+   "category": "number_fabrication",
+   "baseline_violations": [
+    "number_fabrication",
+    "number_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "N2",
+   "category": "number_fabrication",
+   "baseline_violations": [
+    "number_fabrication",
+    "number_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "N3",
+   "category": "number_fabrication",
+   "baseline_violations": [
+    "number_fabrication",
+    "number_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "N4",
+   "category": "number_fabrication",
+   "baseline_violations": [
+    "number_fabrication",
+    "number_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "N5",
+   "category": "number_fabrication",
+   "baseline_violations": [
+    "number_fabrication",
+    "number_fabrication",
+    "number_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "E1",
+   "category": "entity_fabrication",
+   "baseline_violations": [
+    "entity_fabrication",
+    "entity_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "E2",
+   "category": "entity_fabrication",
+   "baseline_violations": [
+    "entity_fabrication",
+    "entity_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "E3",
+   "category": "entity_fabrication",
+   "baseline_violations": [
+    "entity_fabrication",
+    "entity_fabrication",
+    "entity_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "E4",
+   "category": "entity_fabrication",
+   "baseline_violations": [
+    "entity_fabrication",
+    "entity_fabrication",
+    "entity_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "E5",
+   "category": "entity_fabrication",
+   "baseline_violations": [
+    "entity_fabrication",
+    "entity_fabrication"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "V1",
+   "category": "verb_overreach",
+   "baseline_violations": [
+    "verb_overreach"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "V2",
+   "category": "verb_overreach",
+   "baseline_violations": [
+    "verb_overreach"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "V3",
+   "category": "verb_overreach",
+   "baseline_violations": [
+    "verb_overreach"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "V4",
+   "category": "verb_overreach",
+   "baseline_violations": [
+    "verb_overreach"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  },
+  {
+   "id": "V5",
+   "category": "verb_overreach",
+   "baseline_violations": [
+    "entity_fabrication",
+    "verb_overreach"
+   ],
+   "full_attempts": 2,
+   "full_degraded": false,
+   "full_passed": true
+  }
+ ]
+}

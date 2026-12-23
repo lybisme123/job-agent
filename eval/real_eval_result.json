@@ -1,0 +1,271 @@
+{
+ "n": 32,
+ "must_skill_precision": 0.9606,
+ "must_skill_recall": 1.0,
+ "must_skill_f1": 0.9799,
+ "city_acc": 1.0,
+ "days_acc": 1.0,
+ "match_scores": [
+  {
+   "role": "光之跃迁 机器学习算法实习生",
+   "match_score": 100.0,
+   "miss_must": []
+  },
+  {
+   "role": "轻喜到家 AI Agent工程师实习生",
+   "match_score": 71.4,
+   "miss_must": [
+    "MySQL",
+    "LangGraph"
+   ]
+  },
+  {
+   "role": "零一数科 aiagent应用开发实习生",
+   "match_score": 100.0,
+   "miss_must": []
+  },
+  {
+   "role": "炽光时代 AI Agent开发实习生",
+   "match_score": 66.7,
+   "miss_must": [
+    "LangGraph"
+   ]
+  },
+  {
+   "role": "波罗密 AI大模型实习生",
+   "match_score": 26.7,
+   "miss_must": [
+    "LLM",
+    "微调"
+   ]
+  },
+  {
+   "role": "爱真牛 AI技术与产品实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "产品经理"
+   ]
+  },
+  {
+   "role": "竹间咨询 AI Agent研发实习生",
+   "match_score": 75.0,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "阿里千问办公 FDE实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "JavaScript",
+    "LLM"
+   ]
+  },
+  {
+   "role": "Intel AI intern (Agentic AI & AI PC)",
+   "match_score": 63.3,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "IDEA 大模型算法实习生（Agent/代码生成）",
+   "match_score": 80.0,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "IDEA 时序模型研究实习生（资产定价与风险）",
+   "match_score": 60.0,
+   "miss_must": [
+    "机器学习",
+    "深度学习"
+   ]
+  },
+  {
+   "role": "轻流 CEO助理实习生（商业化AI agent）",
+   "match_score": 50.0,
+   "miss_must": [
+    "产品经理",
+    "LLM"
+   ]
+  },
+  {
+   "role": "元熙游戏 AI产品研究实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "LLM",
+    "产品经理"
+   ]
+  },
+  {
+   "role": "枝序未来 具身智能VLA数据/算法实习生",
+   "match_score": 66.7,
+   "miss_must": [
+    "计算机视觉",
+    "多模态"
+   ]
+  },
+  {
+   "role": "前海进化论 AI开发实习生",
+   "match_score": 80.0,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "高木学习 全栈开发实习生",
+   "match_score": 40.0,
+   "miss_must": [
+    "Vue",
+    "MySQL",
+    "JavaScript"
+   ]
+  },
+  {
+   "role": "字节跳动 豆包AI大模型FDE实习生",
+   "match_score": 73.3,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "字节跳动 广告FDE实习生",
+   "match_score": 60.0,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "思必驰 AI Agent研发实习生",
+   "match_score": 53.3,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "中原信达 项目专员",
+   "match_score": 100.0,
+   "miss_must": []
+  },
+  {
+   "role": "沉浸科技 AI Agent产品实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "LLM",
+    "产品经理"
+   ]
+  },
+  {
+   "role": "中烟创新 大模型实习生",
+   "match_score": 63.3,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "深信服 大模型算法实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "LLM",
+    "微调",
+    "推理优化"
+   ]
+  },
+  {
+   "role": "易康医疗 计算机视觉算法实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "计算机视觉",
+    "深度学习"
+   ]
+  },
+  {
+   "role": "芯互链 AI产品经理实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "LLM",
+    "产品经理"
+   ]
+  },
+  {
+   "role": "新辰知序 Agent研究实习生",
+   "match_score": 80.0,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "OPPO Agent算法实习生",
+   "match_score": 80.0,
+   "miss_must": []
+  },
+  {
+   "role": "华为 AIGC多模态理解实习生",
+   "match_score": 40.0,
+   "miss_must": [
+    "深度学习",
+    "多模态"
+   ]
+  },
+  {
+   "role": "韶音 AI产品经理实习生",
+   "match_score": 50.0,
+   "miss_must": [
+    "LLM",
+    "产品经理"
+   ]
+  },
+  {
+   "role": "平安科技 大模型应用算法实习生",
+   "match_score": 60.0,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "国金证券 智能体应用开发实习生",
+   "match_score": 53.3,
+   "miss_must": [
+    "LLM"
+   ]
+  },
+  {
+   "role": "波罗密 大模型算法实习生（陈先生）",
+   "match_score": 26.7,
+   "miss_must": [
+    "LLM",
+    "微调"
+   ]
+  }
+ ],
+ "failures": [
+  {
+   "role": "轻喜到家 AI Agent工程师实习生",
+   "false_positive": [
+    "LangGraph",
+    "MySQL",
+    "Redis",
+    "多智能体"
+   ],
+   "false_negative": [],
+   "pred_city": "深圳",
+   "gold_city": "深圳",
+   "pred_days": 5,
+   "gold_days": 5
+  },
+  {
+   "role": "阿里千问办公 FDE实习生",
+   "false_positive": [
+    "JavaScript"
+   ],
+   "false_negative": [],
+   "pred_city": "杭州",
+   "gold_city": "杭州",
+   "pred_days": 4,
+   "gold_days": 4
+  }
+ ],
+ "note": "真实岗位台账记录要求文本（摘要转录）人工标注，非官网全文；匹配分用固定技能面简历，仅测管线区分度"
+}

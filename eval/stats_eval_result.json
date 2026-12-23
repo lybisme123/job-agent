@@ -1,0 +1,260 @@
+{
+ "n": 32,
+ "must_skill": {
+  "precision": 0.9606,
+  "recall": 1.0,
+  "f1": 0.9799,
+  "bootstrap95": {
+   "precision": {
+    "ci95_low": 0.8963,
+    "ci95_high": 1.0
+   },
+   "recall": {
+    "ci95_low": 1.0,
+    "ci95_high": 1.0
+   },
+   "f1": {
+    "ci95_low": 0.9453,
+    "ci95_high": 1.0
+   }
+  }
+ },
+ "spearman_vs_gold_fit": {
+  "rule_only": 0.3468,
+  "bm25_only": 0.3432,
+  "tfidf_only": 0.3257,
+  "hybrid_rrf_only": 0.3185,
+  "rule70_hybrid30": 0.3414
+ },
+ "spearman_fused_bootstrap95": {
+  "ci95_low": -0.0098,
+  "ci95_high": 0.6533
+ },
+ "per_jd": [
+  {
+   "role": "光之跃迁 机器学习算法实习生",
+   "gold_fit": 3,
+   "rule_score": 100.0,
+   "hybrid_semantic": 31.6,
+   "fused": 79.5
+  },
+  {
+   "role": "轻喜到家 AI Agent工程师实习生",
+   "gold_fit": 2,
+   "rule_score": 71.4,
+   "hybrid_semantic": 32.8,
+   "fused": 59.8
+  },
+  {
+   "role": "零一数科 aiagent应用开发实习生",
+   "gold_fit": 3,
+   "rule_score": 100.0,
+   "hybrid_semantic": 28.3,
+   "fused": 78.5
+  },
+  {
+   "role": "炽光时代 AI Agent开发实习生",
+   "gold_fit": 2,
+   "rule_score": 66.7,
+   "hybrid_semantic": 15.8,
+   "fused": 51.4
+  },
+  {
+   "role": "波罗密 AI大模型实习生",
+   "gold_fit": 1,
+   "rule_score": 36.7,
+   "hybrid_semantic": 13.3,
+   "fused": 29.7
+  },
+  {
+   "role": "爱真牛 AI技术与产品实习生",
+   "gold_fit": 1,
+   "rule_score": 50.0,
+   "hybrid_semantic": 11.3,
+   "fused": 38.4
+  },
+  {
+   "role": "竹间咨询 AI Agent研发实习生",
+   "gold_fit": 3,
+   "rule_score": 75.0,
+   "hybrid_semantic": 18.0,
+   "fused": 57.9
+  },
+  {
+   "role": "阿里千问办公 FDE实习生",
+   "gold_fit": 3,
+   "rule_score": 50.0,
+   "hybrid_semantic": 11.1,
+   "fused": 38.3
+  },
+  {
+   "role": "Intel AI intern (Agentic AI & AI PC)",
+   "gold_fit": 3,
+   "rule_score": 63.3,
+   "hybrid_semantic": 18.6,
+   "fused": 49.9
+  },
+  {
+   "role": "IDEA 大模型算法实习生（Agent/代码生成）",
+   "gold_fit": 2,
+   "rule_score": 80.0,
+   "hybrid_semantic": 25.3,
+   "fused": 63.6
+  },
+  {
+   "role": "IDEA 时序模型研究实习生（资产定价与风险）",
+   "gold_fit": 2,
+   "rule_score": 100.0,
+   "hybrid_semantic": 38.5,
+   "fused": 81.6
+  },
+  {
+   "role": "轻流 CEO助理实习生（商业化AI agent）",
+   "gold_fit": 2,
+   "rule_score": 50.0,
+   "hybrid_semantic": 15.2,
+   "fused": 39.6
+  },
+  {
+   "role": "元熙游戏 AI产品研究实习生",
+   "gold_fit": 2,
+   "rule_score": 50.0,
+   "hybrid_semantic": 20.7,
+   "fused": 41.2
+  },
+  {
+   "role": "枝序未来 具身智能VLA数据/算法实习生",
+   "gold_fit": 1,
+   "rule_score": 66.7,
+   "hybrid_semantic": 27.6,
+   "fused": 55.0
+  },
+  {
+   "role": "前海进化论 AI开发实习生",
+   "gold_fit": 3,
+   "rule_score": 80.0,
+   "hybrid_semantic": 20.7,
+   "fused": 62.2
+  },
+  {
+   "role": "高木学习 全栈开发实习生",
+   "gold_fit": 2,
+   "rule_score": 60.0,
+   "hybrid_semantic": 20.8,
+   "fused": 48.2
+  },
+  {
+   "role": "字节跳动 豆包AI大模型FDE实习生",
+   "gold_fit": 3,
+   "rule_score": 73.3,
+   "hybrid_semantic": 15.2,
+   "fused": 55.9
+  },
+  {
+   "role": "字节跳动 广告FDE实习生",
+   "gold_fit": 2,
+   "rule_score": 60.0,
+   "hybrid_semantic": 18.3,
+   "fused": 47.5
+  },
+  {
+   "role": "思必驰 AI Agent研发实习生",
+   "gold_fit": 3,
+   "rule_score": 53.3,
+   "hybrid_semantic": 15.5,
+   "fused": 42.0
+  },
+  {
+   "role": "中原信达 项目专员",
+   "gold_fit": 0,
+   "rule_score": 100.0,
+   "hybrid_semantic": 12.5,
+   "fused": 73.8
+  },
+  {
+   "role": "沉浸科技 AI Agent产品实习生",
+   "gold_fit": 2,
+   "rule_score": 50.0,
+   "hybrid_semantic": 15.4,
+   "fused": 39.6
+  },
+  {
+   "role": "中烟创新 大模型实习生",
+   "gold_fit": 1,
+   "rule_score": 63.3,
+   "hybrid_semantic": 16.3,
+   "fused": 49.2
+  },
+  {
+   "role": "深信服 大模型算法实习生",
+   "gold_fit": 1,
+   "rule_score": 66.7,
+   "hybrid_semantic": 19.8,
+   "fused": 52.6
+  },
+  {
+   "role": "易康医疗 计算机视觉算法实习生",
+   "gold_fit": 1,
+   "rule_score": 75.0,
+   "hybrid_semantic": 19.0,
+   "fused": 58.2
+  },
+  {
+   "role": "芯互链 AI产品经理实习生",
+   "gold_fit": 2,
+   "rule_score": 50.0,
+   "hybrid_semantic": 16.0,
+   "fused": 39.8
+  },
+  {
+   "role": "新辰知序 Agent研究实习生",
+   "gold_fit": 3,
+   "rule_score": 80.0,
+   "hybrid_semantic": 39.3,
+   "fused": 67.8
+  },
+  {
+   "role": "OPPO Agent算法实习生",
+   "gold_fit": 3,
+   "rule_score": 80.0,
+   "hybrid_semantic": 30.0,
+   "fused": 65.0
+  },
+  {
+   "role": "华为 AIGC多模态理解实习生",
+   "gold_fit": 1,
+   "rule_score": 60.0,
+   "hybrid_semantic": 23.4,
+   "fused": 49.0
+  },
+  {
+   "role": "韶音 AI产品经理实习生",
+   "gold_fit": 2,
+   "rule_score": 50.0,
+   "hybrid_semantic": 17.4,
+   "fused": 40.2
+  },
+  {
+   "role": "平安科技 大模型应用算法实习生",
+   "gold_fit": 3,
+   "rule_score": 80.0,
+   "hybrid_semantic": 23.7,
+   "fused": 63.1
+  },
+  {
+   "role": "国金证券 智能体应用开发实习生",
+   "gold_fit": 3,
+   "rule_score": 73.3,
+   "hybrid_semantic": 31.1,
+   "fused": 60.7
+  },
+  {
+   "role": "波罗密 大模型算法实习生（陈先生）",
+   "gold_fit": 1,
+   "rule_score": 36.7,
+   "hybrid_semantic": 11.9,
+   "fused": 29.3
+  }
+ ],
+ "note": "32条真实岗位台账记录文本人工标注（单人标注+第二遍自检，见ANNOTATION.md）；gold_fit为人工相关性等级0-3；Bootstrap以JD为重采样单位B=2000种子固定；语义分为BM25+TF-IDF词面混合召回，非神经embedding"
+}
