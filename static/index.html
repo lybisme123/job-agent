@@ -1,0 +1,138 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI求职投递助手 · 防虚构简历对齐</title>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;max-width:1080px;margin:0 auto;padding:20px 16px 60px;color:#1a1a2e;background:#f7f8fb}
+h1{margin:4px 0}.sub{color:#555;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+textarea{width:100%;height:150px;padding:10px;border:1px solid #ccd;border-radius:10px;font:inherit;resize:vertical}
+button{padding:9px 18px;margin:10px 8px 10px 0;border:0;border-radius:9px;background:#2456c8;color:#fff;cursor:pointer;font:inherit}
+button.ghost{background:#e8ecf6;color:#2456c8}button:hover{opacity:.88}
+.card{background:#fff;border:1px solid #e2e5ef;border-radius:12px;padding:16px;margin:14px 0;box-shadow:0 1px 4px rgba(20,30,80,.05)}
+.score{font-size:44px;font-weight:800;color:#2456c8}
+.tag{display:inline-block;background:#e7f0ff;color:#17418f;padding:2px 9px;border-radius:11px;margin:2px;font-size:13px}
+.tag.miss{background:#ffe7e7;color:#a11}.tag.ok{background:#e3f6e8;color:#14662e}
+.bar{height:10px;background:#eceef5;border-radius:6px;overflow:hidden;margin:4px 0 2px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#2456c8,#3f9be0)}
+.dim{margin:10px 0}.dim b{display:flex;justify-content:space-between}.dim small{color:#666}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid #edf0f6;padding:7px 6px;text-align:left;vertical-align:top}
+.viol{background:#fff1f1;border:1px solid #f3c2c2;border-radius:9px;padding:10px 12px;margin:8px 0;color:#8c1414}
+.pass{background:#eef9f0;border:1px solid #bfe6c8;border-radius:9px;padding:10px 12px;margin:8px 0;color:#14662e}
+.warn{background:#fff8e6;border:1px solid #f0dfae;border-radius:9px;padding:10px 12px;margin:8px 0;color:#7a5a00}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}@media(max-width:760px){.board{grid-template-columns:repeat(2,1fr)}}
+.col{background:#f0f2f8;border-radius:10px;padding:10px;min-height:70px}.col h4{margin:2px 0 8px}
+.job{background:#fff;border-radius:8px;padding:8px;margin:6px 0;font-size:14px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+label{font-weight:600;display:block;margin:8px 0 4px}small.note,span.note,p.note{color:#777}
+button:disabled{opacity:.55;cursor:wait}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#8c1414;color:#fff;padding:10px 18px;border-radius:10px;display:none;z-index:9;max-width:90vw}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid #cdd8f5;border-top-color:#2456c8;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(max-width:560px){body{padding:12px 10px 40px}h1{font-size:22px}.score{font-size:34px}
+button{width:100%;margin:6px 0;padding:12px}table{font-size:12px;display:block;overflow-x:auto}
+.board{grid-template-columns:1fr}textarea{height:120px}}
+</style></head><body>
+<h1>AI求职投递助手</h1>
+<p class="sub">事实账本 + 三层防虚构审计：JD解析 → 四维可解释打分 → 改写审计（数字守恒 / 实体白名单 / 动词越权）→ 投递看板。缺失技能只进待补清单，绝不虚构。</p>
+<button class="ghost" onclick="fillDemo()">一键填充演示数据</button>
+<span id="health" class="note"></span>
+<div class="grid">
+ <div><label>岗位 JD</label><textarea id="jd" placeholder="粘贴岗位 JD 全文"></textarea></div>
+ <div><label>我的简历</label><textarea id="resume" placeholder="粘贴简历文本，或上传文件"></textarea>
+ <input type="file" id="file" accept=".docx,.pdf,.txt,.md"> <span id="upmsg" class="note"></span></div>
+</div>
+<button id="runBtn" onclick="run()">匹配分析 + 事实账本</button>
+<button class="ghost" onclick="exportMd()">导出 Markdown 报告</button>
+<button class="ghost" onclick="save()">存入投递台账</button>
+<div id="out"></div>
+<div class="card"><h2>改写审计演示</h2>
+<p class="note">把 AI 改写稿粘进来过三层审计：违规红标拦截 → 规则自纠（≤2次）→ 仍违规则熔断降级回原文。</p>
+<textarea id="candidate" placeholder="粘贴待审计的改写稿"></textarea>
+<button id="auditBtn" onclick="audit()">审计改写稿</button>
+<div id="auditOut"></div>
+<h3>人机补录真实事实</h3>
+<p class="note">审计误拦了真实经历？把真实事实补录进账本（标注来源），立即重审计。</p>
+<textarea id="supplement" placeholder="例：2026.12 独立开发求职助手，pytest 45项通过" style="height:70px"></textarea>
+<button class="ghost" onclick="supplement()">补录并重审计</button>
+<div id="suppOut"></div></div>
+<div id="toast"></div>
+<h2>投递看板</h2><div id="board"></div>
+<script>
+const $=id=>document.getElementById(id);let last=null;
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',4200)}
+async function post(url,body){let r;try{r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})}
+catch(e){toast('网络错误：服务未响应，请确认后端已启动');throw e}
+const d=await r.json().catch(()=>({}));
+if(!r.ok){toast('请求失败（'+r.status+'）：'+(d.detail||'未知错误'));throw new Error(r.status)}
+return d}
+function busy(id,on,label){const b=$(id);if(!b)return;b.disabled=on;
+b.innerHTML=on?'<span class="spin"></span> 处理中…':label}
+async function fillDemo(){const d=await (await fetch('/api/demo')).json();
+ $('jd').value=d.jd_text;$('resume').value=d.resume_text;$('candidate').value=d.rewrite_candidate;
+ await post('/api/demo-seed',{});load();await run();await audit();}
+$('file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;
+ $('upmsg').textContent='解析中…';const fd=new FormData();fd.append('file',f);
+ const r=await fetch('/api/upload-resume',{method:'POST',body:fd});const d=await r.json();
+ if(r.ok){$('resume').value=d.text;$('upmsg').textContent=`已解析 ${d.filename}（${d.format}，${d.char_len}字）`;}
+ else $('upmsg').textContent='解析失败：'+(d.detail||r.status);});
+async function run(){if(!$('jd').value.trim()||!$('resume').value.trim()){toast('请先填写 JD 和简历，或点一键填充演示数据');return}
+busy('runBtn',true);try{const body={jd_text:$('jd').value,resume_text:$('resume').value};
+ last=await post('/api/match',body);
+ const s=await post('/api/suggest',body), led=await post('/api/facts',{resume_text:body.resume_text});
+ const names={hard_gate:'硬门槛',semantic:'语义匹配',evidence:'证据强度',expression:'表达质量'};
+ const dims=Object.entries(last.breakdown.dimensions).map(([k,d])=>
+  `<div class="dim"><b><span>${names[k]}</span><span>${d.score} / ${d.max}</span></b>
+   <div class="bar"><i style="width:${d.score/d.max*100}%"></i></div><small>${esc(d.explain)}</small></div>`).join('');
+ const facts=led.facts.map(f=>`<tr><td>${f.fact_id}</td><td>${esc(f.text)}</td>
+  <td>${f.entities.map(e=>`<span class="tag">${esc(e)}</span>`).join('')||'-'}</td>
+  <td>${f.numbers.join('、')||'-'}</td><td>${esc(f.role_label)}</td></tr>`).join('');
+ $('out').innerHTML=`<div class="card"><span class="score">${last.breakdown.total}</span> <small>四维总分 / 100（技能匹配分 ${last.score}）</small>
+  ${dims}
+  <p>命中必备：${last.hit_must.map(x=>`<span class="tag ok">${esc(x)}</span>`).join('')||'无'}</p>
+  <p>缺失必备（待补清单，不虚构）：${last.miss_must.map(x=>`<span class="tag miss">${esc(x)}</span>`).join('')||'无'}</p>
+  <ul>${s.suggestions.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><small class="note">建议模式：${s.mode}</small></div>
+  <div class="card"><h3>事实账本（${led.facts.length}条原子事实）</h3>
+  <p class="note">实体白名单 ${led.entity_whitelist.length} 个 · 数字集合 ${led.number_set.length} 个 · 最高角色级别：${esc(led.max_role_label)}</p>
+  <table><tr><th>ID</th><th>原子事实</th><th>实体</th><th>数字</th><th>角色</th></tr>${facts}</table></div>`;
+window._lastReport={body,last,s,led};}finally{busy('runBtn',false,'匹配分析 + 事实账本')}}
+async function audit(){busy('auditBtn',true);try{const d=await post('/api/rewrite-audit',
+ {resume_text:$('resume').value,candidate_text:$('candidate').value,jd_text:$('jd').value});
+window._lastAudit=d;
+ const v=d.first_audit.violations;
+ let html=v.length?`<div class="viol"><b>⛔ 首审拦截 ${v.length} 处虚构：</b><ul>${
+   v.map(x=>`<li>[${esc(x.type)}] ${esc(x.detail)}</li>`).join('')}</ul></div>`
+  :`<div class="pass"><b>✅ 首审通过</b>，无数字/实体/动词违规。</div>`;
+ html+=d.degraded?`<div class="warn"><b>熔断降级</b>：自纠 ${d.attempts-1} 次仍违规，已回退原文，虚构稿不放行。</div>`
+  :v.length?`<div class="pass"><b>自纠成功</b>（第 ${d.attempts} 次尝试通过审计），放行稿：<br>${esc(d.text)||'（违规句已删除，无剩余内容）'}</div>`:'';
+ html+=`<p class="note">有效改写增益 ${d.gain.gain}/100${d.gain.is_parrot?'（⚠️复读机：近乎复制且无对齐增益）':''} · 相似度 ${d.gain.similarity} · Trace ${esc(d.trace.trace_id)} · 延迟 ${d.trace.latency_ms}ms · 重试 ${d.trace.retries} · 触发规则 ${esc(d.trace.triggered_rules.join('、')||'无')}</p>`;
+ $('auditOut').innerHTML=html;}finally{busy('auditBtn',false,'审计改写稿')}}
+async function supplement(){if(!$('supplement').value.trim()){toast('请先填写要补录的真实事实');return}
+const d=await post('/api/facts/supplement',{resume_text:$('resume').value,
+supplement_text:$('supplement').value,candidate_text:$('candidate').value});
+$('resume').value=d.merged_resume_text;
+$('suppOut').innerHTML=`<div class="pass">已补录 ${d.supplemented_facts} 条事实进账本（来源标注 user_supplement）。`+
+(d.reaudit?(d.reaudit.passed?'重审计通过 ✅':'重审计仍拦截 '+d.reaudit.violations.length+' 处：'+
+d.reaudit.violations.map(v=>esc(v.type)).join('、')):'')+'</div>';run()}
+function exportMd(){const r=window._lastReport;if(!r){toast('先跑一次匹配分析再导出');return}
+const b=r.last.breakdown;let md='# AI求职投递助手分析报告\n\n'+
+`四维总分 ${b.total}/100（技能匹配分 ${r.last.score}）\n\n`+
+Object.entries(b.dimensions).map(([k,d])=>`- ${k}: ${d.score}/${d.max} — ${d.explain}`).join('\n')+
+`\n\n命中必备：${r.last.hit_must.join('、')||'无'}\n缺失必备（待补，不虚构）：${r.last.miss_must.join('、')||'无'}\n\n## 建议\n`+
+r.s.suggestions.map(x=>'- '+x).join('\n')+'\n\n## 事实账本\n'+
+r.led.facts.map(f=>`- ${f.fact_id} ${f.text}`).join('\n');
+if(window._lastAudit){const a=window._lastAudit;
+md+=`\n\n## 改写审计\n首审违规 ${a.first_audit.violations.length} 处；增益 ${a.gain.gain}/100；Trace ${a.trace.trace_id}\n`+
+a.first_audit.violations.map(v=>`- [${v.type}] ${v.detail}`).join('\n')}
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([md],{type:'text/markdown'}));
+a.download='job-agent-report.md';a.click();URL.revokeObjectURL(a.href)}
+async function save(){const company=prompt('公司名','示例公司'),role=prompt('岗位名','AI Agent实习生');
+ if(!company)return;await post('/api/applications',{company,role,city:last?.jd?.city,
+ channel:'官网',score:last?.breakdown?.total,jd_text:$('jd').value});load();}
+async function load(){const d=await (await fetch('/api/applications')).json();
+ const cols=['待投递','已投递','面试中','已结束'];
+ $('board').innerHTML=`<p class="note">共 ${d.stats.total} 条 · ${esc(JSON.stringify(d.stats.by_status))}</p><div class="board">`+
+ cols.map(c=>`<div class="col"><h4>${c}（${d.items.filter(a=>a.status===c).length}）</h4>`+
+  d.items.filter(a=>a.status===c).map(a=>`<div class="job"><b>${esc(a.company)}</b><br>${esc(a.role)} · ${esc(a.city||'')}<br><small>${esc(a.channel||'')} · 匹配 ${a.score??'-'}</small></div>`).join('')+'</div>').join('')+'</div>';}
+fetch('/api/health').then(r=>r.json()).then(d=>$('health').textContent='服务正常 · 模式：'+d.llm_mode);
+load();
+</script></body></html>
