@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt ruff
+      - name: Lint
+        run: ruff check app eval tests
+      - name: Test
+        run: pytest -q
+      - name: Eval smoke
+        run: |
+          python eval/build_real_jd.py
+          python eval/run_real_eval.py > /dev/null
+          python eval/run_metrics_eval.py > /dev/null
+          python eval/run_stats_eval.py > /dev/null
