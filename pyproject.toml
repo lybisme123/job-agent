@@ -1,0 +1,16 @@
+[project]
+name = "job-agent"
+version = "0.4.0"
+description = "AI求职投递助手：事实账本+防虚构审计+可解释匹配"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
